@@ -16,3 +16,6 @@ https://site-reliability.org/regular-expression-regex-performance-the-fundamenta
 http://dchua.com/using-graylog-extractors/
 ```
 
+1. Giải thích về extractors
+1. Trang để học về regex
+1. Phân tích về hiệu năng khi sử dụng kỹ thuật regex
