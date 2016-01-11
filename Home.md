@@ -1,10 +1,10 @@
 ### Các trang tham khảo về graylog hay
 
-1. Phân tích về hiệu năng khi sử dụng kỹ thuật regex
+1. 1. Phân tích về hiệu năng khi sử dụng kỹ thuật regex
 ```sh
 https://site-reliability.org/regular-expression-regex-performance-the-fundamental-guide-3d39e6af33af#.d9y33dhzx
 ```
-2. Trang để học về regex
+1. 2. Trang để học về regex
 ```sh
 http://regexone.com/
 ```
@@ -12,3 +12,7 @@ http://regexone.com/
 ```sh
 http://dchua.com/using-graylog-extractors/
 ```
+
+1. dòng 1
+1. dòng 2
+1. dòng 3
